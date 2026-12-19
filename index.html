@@ -3,38 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Framilo Privacy Policy</title>
-<style>html{color-scheme:light dark}body{margin:0;font:1rem/1.65 system-ui,sans-serif}main{max-width:44rem;margin:auto;padding:2.5rem 1.25rem 4rem}h1,h2{line-height:1.2}h2{margin-top:2rem;font-size:1.25rem}a{overflow-wrap:anywhere}</style>
+<meta name="description" content="How Framilo for iOS and Android handles your photos, print drafts and diagnostics. Find help or contact the developer.">
+<title>Framilo Privacy Policy &amp; Support</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafbf9;--ink:#172e2d;--dim:#486461;--line:#cbd9d4;--accent:#006458;--soft:#e0f3ea}
+@media(prefers-color-scheme:dark){:root{--bg:#10201e;--ink:#eef6f2;--dim:#b1c9c3;--line:#36524e;--accent:#89e5cc;--soft:#193731}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.04rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(100% - 2.4rem,44rem);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;padding:1.25rem 0}
+header{border-bottom:1px solid var(--line)}
+.brand{font-size:1.45rem;font-weight:750;letter-spacing:-.045em}
+a{color:var(--accent);text-underline-offset:.22em}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em}
+h1{font-size:clamp(2.25rem,7vw,3.2rem);margin:2.4rem 0 .5rem}
+h2{font-size:1.45rem;margin:2.15rem 0 .7rem}
+h3{font-size:1.08rem;margin:1.4rem 0 .35rem}
+p{margin:0 0 1rem}
+.meta,footer{font-size:.92rem;color:var(--dim)}
+.lead,#support{background:var(--soft);padding:1.2rem;border-radius:1rem;margin:1.5rem 0}
+#support{scroll-margin-top:1rem}
+#support h2{margin-top:0}
+#support p:last-child{margin:0}
+footer{border-top:1px solid var(--line);padding-bottom:2rem}
+</style>
 </head>
-<body><main>
-<h1>Framilo Privacy Policy</h1>
+<body>
+<header id="top"><span class="brand">Framilo</span><a href="#support">Support &amp; contact</a></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">iOS and Android · Updated <time datetime="2026-12-19">December 19, 2026</time></p>
+<p class="lead"><strong>Your photos are processed on your device.</strong> You can make passport, visa and ID photos without creating an account. Framilo sends usage and diagnostic reports to Google. These reports exclude your photos, face detection results and exported files.</p>
+<p>This policy covers Framilo for iOS (<code>com.framilo.document</code>) and Android (<code>com.framilo.my_document</code>). The developer maintains this page on GitHub as zmgzmgzmg.</p>
 
-<h2>About this policy</h2>
-<p>Framilo for Android (com.framilo.my_document) helps you make passport, visa and ID photos. You can use it without an account. The developer maintains the Framilo policy repository under the GitHub name zmgzmgzmg.</p>
+<h2>Camera, photos and face detection</h2>
+<p>Framilo uses the camera when you take a picture and accesses photos you select for editing. It can save a finished photo to your library when you ask. You can manage camera and photo permissions in your device settings.</p>
+<p>Cropping, resizing, compression, background changes and print layout happen on your device. Framilo detects face positions to guide framing and check the number and placement of faces. It separates the person from the background when needed. This processing uses Google ML Kit and, on iOS, Apple Vision.</p>
+<p>Framilo does not identify people or create face profiles. It uses face positions and segmentation masks during editing and checks, without saving them in print drafts or sending them to the developer or analytics services. Photos and exported files stay on your device unless you share, print, sync or back them up.</p>
 
-<h2>Photos and on-device processing</h2>
-<p>Framilo processes photos you take or select on your device. It can crop, resize and compress photos, detect faces to help with framing, separate the subject from the background and prepare prints. Framilo uses face detection only for framing and photo checks. It does not identify people or upload your photos, face detection results or exports to the developer. The app does not include them in analytics or crash reports.</p>
+<h2>Local storage and deletion</h2>
+<p>Framilo remembers size preferences and can save the latest print draft, including copies of photos, paper size and quantities. The draft stays until you replace or delete it. Use the delete button beside the draft on the home screen to remove it. Editing and sharing can create temporary files.</p>
+<p>To remove local drafts, preferences and cached files, delete the app on iOS or clear app storage on Android. Delete saved photos and PDFs separately wherever you saved them. Check iCloud, Android backups, device transfers and photo sync services for other copies.</p>
 
-<h2>What stays on your device</h2>
-<p>Framilo can remember your size preferences and automatically save the latest print draft, including photo copies, paper size and quantities. A draft remains until replaced or deleted. Use the delete button beside the draft on the home screen. Clearing the app’s storage in Android removes local drafts, settings and cached files. Processing and sharing may create temporary files.</p>
-<p>To remove saved photos and PDFs, delete them where you saved them. Android backup, device transfer and gallery sync may create other copies depending on your settings. Manage those copies in the relevant service.</p>
+<h2>Usage and diagnostics</h2>
+<p>Google Analytics for Firebase and Firebase Crashlytics are enabled by default in the iOS and Android releases. They and Google ML Kit send usage or diagnostic data to Google over HTTPS. The developer uses reports to understand feature use, investigate failures and improve performance.</p>
+<h3>Usage analytics</h3>
+<p>Analytics may associate an app instance identifier with device and app details, session activity, product interactions and approximate location inferred from your IP address. Events can record camera or gallery use, country and document presets, searches with no results, cropping, compression, printing, exports and failures. Custom events exclude search text and file paths.</p>
+<p>Framilo does not display ads or use these reports to target ads. The Android app disables advertising ID collection and ad personalization.</p>
+<h3>Crashes and performance</h3>
+<p>Crashlytics collects installation identifiers, device and app details, crash times, error types and stack traces. Reports may include recent analytics events to help diagnose a crash.</p>
+<p>ML Kit may send installation identifiers, device and app details, feature usage, image format and resolution, input and output sizes, processing times and error codes for diagnostics and usage analysis.</p>
 
-<h2>Usage analytics</h2>
-<p>In the Android release, Google Analytics for Firebase and Firebase Crashlytics are enabled by default. These services and Google ML Kit send usage or diagnostic data to Google over HTTPS. Reports help the developer understand which features people use and resolve problems.</p>
-<p>Analytics may collect an app instance identifier, device and app details, session activity and approximate location derived from the network IP address. Events can indicate camera or gallery use, selected country and document presets, searches with no results, cropping, compression, printing, exports and failures. Framilo’s custom analytics events exclude photos, face data, file paths and search text. Advertising ID collection and ad personalization are disabled in the app.</p>
-
-<h2>Crash reports and ML Kit diagnostics</h2>
-<p>Firebase Crashlytics collects installation identifiers, device and app details, crash times, error types and stack traces. Reports may include recent analytics events to help diagnose a crash.</p>
-<p>Google ML Kit processes faces and backgrounds locally. For diagnostics and usage analysis, it may send installation identifiers, device and app details, feature usage, image format and resolution, input and output sizes, processing times and error codes to Google.</p>
-
-<h2>How long reports are kept</h2>
-<p>Google Analytics uses the retention setting for this app. Standard settings for user and event data are 2 or 14 months. New activity can restart the retention period for a user identifier. Aggregated reports may last longer. Google starts removing Crashlytics crash traces and associated identifiers after 90 days. Google manages ML Kit diagnostic data under its own policies.</p>
-<p>Clearing local storage does not erase reports already sent. To ask about access or deletion, use the privacy contact below. Because Framilo has no accounts, it may be difficult to match a report to a particular person.</p>
+<h2>Report retention and your choices</h2>
+<p>Google Analytics uses the retention period configured for the app. Standard user and event data settings are 2 or 14 months. New activity can restart the period for a user identifier. Aggregated reports may last longer. Google begins removing Crashlytics crash traces and associated identifiers after 90 days. Google manages ML Kit diagnostics under its own policies.</p>
+<p>Clearing local storage does not delete reports already sent. To ask about access, deletion or withdrawing consent, <a href="#support">contact the developer</a>. Without app accounts, the developer may be unable to match a report to you.</p>
+<p>Learn more about <a href="https://support.google.com/analytics/answer/7667196">Analytics retention</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://developers.google.com/ml-kit/terms">ML Kit data processing</a>.</p>
 
 <h2>Sharing, printing and external services</h2>
-<p>When you share or print a file, Android passes it to the app or print service you choose. Google Play handles reviews. External sites, including official document sources and GitHub, and the services you choose handle data under their own policies.</p>
+<p>When you share or print a file, iOS or Android passes it to the app or print service you choose. The App Store and Google Play handle reviews. External sites, including official document sources and GitHub, and services you choose handle information under their own policies.</p>
 
-<h2>Privacy questions and requests</h2>
-<p>Contact the developer through the Framilo privacy contact page. GitHub issues are public. Do not post photos, identification documents, contact details or device identifiers. If your request needs private details, ask for a private way to continue. Updates will appear on the published policy page.</p>
-</main></body>
+<section id="support" aria-labelledby="help">
+<h2 id="help">Support &amp; privacy requests</h2>
+<p>For help with Framilo on iPhone or Android, <a href="https://github.com/zmgzmgzmg/framilo-legal/issues/new">contact the developer on GitHub</a>. Sign in to GitHub to open an issue. For technical questions, describe which step failed and include your app and operating system versions.</p>
+<p><strong>GitHub issues are public.</strong> Do not post photos, ID documents, contact details, device identifiers or private logs. For a private request, ask for a private contact method before sharing any details.</p>
+</section>
+</main>
+<footer><span>Policy updates will appear on this page.</span><a href="#top">Back to top</a></footer>
+</body>
 </html>
